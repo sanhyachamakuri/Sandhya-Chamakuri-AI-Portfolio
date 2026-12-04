@@ -1,2 +1,76 @@
-# Sandhya-Chamakuri-AI-Portfolio
-Applied AI Portfolio – Houston Community College, showcasing my AI projects, technical skills, and learning journey.
+
+# Sandhya Chamakuri – Applied AI Portfolio
+
+## About Me
+
+I am pursuing an associate degree in Computer Science, Information and AI at Houston Community College (HCC), with an expected graduation in Spring 2027.
+
+I am interested in Artificial Intelligence, Computer Vision, Machine Learning, and Database Management. This portfolio showcases my academic projects, technical skills, and hands-on learning experience.
+
+## Education
+
+- Houston Community College (HCC)
+- Associate Degree – Computer Science, Information and AI
+- Expected Graduation: Spring 2027
+
+## Technical Skills
+
+- Artificial Intelligence and Machine Learning
+- Computer Vision
+- Python
+- YOLO Object Detection
+- OpenCV
+- Google Colab
+- Jupyter Notebooks
+- Oracle Database and SQL
+- Linux and Unix
+- AWS and Microsoft Azure
+- Virtualization
+- Git and GitHub
+- Microsoft Office
+
+## Featured Courses and Projects
+
+### Computer Vision and AI (ITAI 1378)
+
+**License Plate Detection Using YOLO**
+
+A computer vision group project focused on detecting vehicle license plates using the YOLO object detection model.
+
+Technologies used:
+- Python
+- YOLO
+- OpenCV
+- Google Colab
+
+### Database Theory
+
+- Database design
+- Entity Relationship Diagrams (ERD)
+- Oracle APEX
+- SQL queries and database management
+
+### Introduction to Virtualization
+
+- Microsoft Hyper-V
+- Citrix Hypervisor
+- Virtual machine management
+- AWS and Microsoft Azure
+
+### Linux Command Line
+
+- Linux commands
+- File and directory management
+- User and group management
+- File permissions
+
+## Career Goals
+
+My goal is to apply my technical knowledge and practical skills in a professional technology environment while continuing to develop my expertise in AI and data management.
+
+## Contact
+
+- Email: W217543882@student.hccs.edu
+- LinkedIn: https://www.linkedin.com/in/sandhyachamakuri/
+- GitHub: https://github.com/sanhyachamakuri
+
