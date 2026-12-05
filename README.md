@@ -33,6 +33,8 @@ I am interested in Artificial Intelligence, Computer Vision, Machine Learning, a
 
 ### Computer Vision and AI (ITAI 1378)
 
+[View Final Project – License Plate Detection Using YOLO](https://github.com/sanhyachamakuri/Sandhya-Chamakuri-AI-Portfolio/tree/main/ComputerVision-ITAI1378/License-Plate-Detection-YOLO)
+
 **License Plate Detection Using YOLO**
 
 A computer vision group project focused on detecting vehicle license plates using the YOLO object detection model.
