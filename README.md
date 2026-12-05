@@ -45,6 +45,14 @@ Technologies used:
 - OpenCV
 - Google Colab
 
+#### L05 – Chihuahua or Muffin with CNN
+
+An image classification project using Python, PyTorch, and Convolutional Neural Networks (CNN).
+
+**Validation Accuracy:** 93.33%
+
+[View L05 CNN Project](https://github.com/sanhyachamakuri/Sandhya-Chamakuri-AI-Portfolio/tree/main/ComputerVision-ITAI1378/L05-Chihuahua-Muffin-CNN)
+
 ### Database Theory
 
 - Database design
